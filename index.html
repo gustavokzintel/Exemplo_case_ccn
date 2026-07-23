@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      window.scrollTo(0, 0);
+    </script>
+    <title>Desenvolvimento, Inovação & IA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="rotate-notice" role="dialog" aria-modal="true" aria-live="polite" aria-label="Visualiza&ccedil;&atilde;o indispon&iacute;vel no mobile" tabindex="-1">
+      <div class="rotate-notice__content">
+        <span class="rotate-notice__icon" aria-hidden="true"></span>
+        <p>Troque para um computador ou notebook para visualizar esta experi&ecirc;ncia na web.</p>
+      </div>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <header class="site-header" aria-label="Navegação por capítulos">
+      <a class="brand" href="#inovacao" aria-label="Ir para o início">
+        <span class="brand-mark"></span>
+        <span>Inovação & IA</span>
+      </a>
+      <nav class="chapter-nav" aria-label="Capítulos">
+        <a href="#inovacao" data-nav="inovacao">01</a>
+        <a href="#tese" data-nav="tese">02</a>
+        <a href="#agencia-online" data-nav="smart">03</a>
+        <a href="#forma-sistema" data-nav="frentes">04</a>
+      </nav>
+    </header>
+
+    <aside class="progress-rail" aria-hidden="true">
+      <span class="progress-line"></span>
+      <span class="progress-dot"></span>
+    </aside>
+
+    <section class="visual-stage" aria-hidden="true">
+      <div class="mosaic-photo-bg mosaic-photo-bg--a"></div>
+      <div class="mosaic-photo-bg mosaic-photo-bg--b"></div>
+      <canvas id="orbCanvas"></canvas>
+      <div class="stage-light stage-light--top"></div>
+      <div class="stage-light stage-light--floor"></div>
+    </section>
+
+    <main class="story">
+      <section class="chapter chapter--interactive-mosaic chapter--center" id="inovacao" data-state="question" data-nav-group="inovacao">
+        <div class="mosaic-hotspots" aria-label="Sinais de inovação">
+          <button class="mosaic-hotspot" type="button" data-hotspot="capturar" aria-label="Capturar">
+            <span class="mosaic-hotspot__label">Capturar</span>
+          </button>
+          <button class="mosaic-hotspot" type="button" data-hotspot="organizar" data-label-side="left" aria-label="Organizar">
+            <span class="mosaic-hotspot__label">Organizar</span>
+          </button>
+          <button class="mosaic-hotspot" type="button" data-hotspot="escalar" aria-label="Escalar">
+            <span class="mosaic-hotspot__label">Escalar</span>
+          </button>
+          <button class="mosaic-hotspot" type="button" data-hotspot="governar" aria-label="Governar">
+            <span class="mosaic-hotspot__label">Governar</span>
+          </button>
+          <button class="mosaic-hotspot" type="button" data-hotspot="priorizar" data-label-side="left" aria-label="Priorizar">
+            <span class="mosaic-hotspot__label">Priorizar</span>
+          </button>
+        </div>
+        <div class="copy copy--center copy--hotspot-response has-content">
+          <p class="eyebrow" data-hotspot-eyebrow>Capturar</p>
+          <h2 data-hotspot-title>Onde a inovação já acontece?</h2>
+          <p data-hotspot-text>Identificar sinais, aprendizados e soluções que hoje aparecem de forma isolada dentro da agência.</p>
+        </div>
+      </section>
+
+      <section class="chapter chapter--right" id="tese" data-state="thesis" data-nav-group="tese">
+        <div class="copy">
+          <p class="eyebrow">A tese</p>
+          <h2>Inovação precisa de gravidade.</h2>
+          <p>Sem uma estrutura que atraia, filtre e transforme sinais em prática, a energia continua se dispersando.</p>
+        </div>
+      </section>
+
+      <section class="chapter chapter--split" id="agencia-online" data-state="threshold" data-nav-group="smart">
+        <div class="copy">
+          <p class="eyebrow">OBJETIVO GERAL</p>
+          <h2>Estar online não é o mesmo que performar online, nosso foco é ser SMART.</h2>
+          <p>Esse é o trabalho do departamento: conduzir a transição da agência para um modelo SMART, que escala produção, acelera inteligência operacional, facilita governança e automatiza processos por meio de tecnologia e IA. Uma agência desenhada para performar online, não apenas para estar online.</p>
+        </div>
+      </section>
+
+      <section class="chapter chapter--right" id="forma-sistema" data-state="void" data-nav-group="frentes">
+        <img class="system-shape-visual" src="assets/org-clarity-visual.svg" alt="" aria-hidden="true" />
+        <svg class="system-particles" viewBox="0 0 4500 4500" aria-hidden="true" focusable="false">
+          <defs>
+            <clipPath id="system-car-particle-clip" clipPathUnits="userSpaceOnUse">
+              <polygon points="3556.73,2012.83 3556.73,2142.95 3929.35,2327.09 3929.35,2012.83" />
+              <path d="M1026.76,2410.27c11.6-51.35,37.46-98.5,75.6-136.64c15.05-15.05,31.49-28.18,49.05-39.28c-241.82,35.54-599.01,107.53-580.03,118.33c7.81,4.45,111.91,17.89,252.35,34.38L748,2539.04c-46.88,11.78-85.28,23.26-94.67,31.14c-27.96,23.47-49.66,60.89-49.66,60.89h362.99v-139.79c0,0-61.22,11.9-129.73,26.99l133.82-114.3C989.22,2406.05,1007.93,2408.16,1026.76,2410.27z" />
+              <path d="M1301.69,2235.78c-130.98,0-237.17,106.19-237.17,237.17c0,130.98,106.18,237.17,237.17,237.17c130.98,0,237.17-106.18,237.17-237.17C1538.85,2341.97,1432.67,2235.78,1301.69,2235.78z M1301.69,2595.78c-67.83,0-122.83-55-122.83-122.83c0-67.83,54.99-122.83,122.83-122.83c67.83,0,122.83,54.99,122.83,122.83C1424.51,2540.78,1369.52,2595.78,1301.69,2595.78z" />
+              <path d="M3855.33,2408.46c4.87,20.9,7.39,42.5,7.39,64.49c0,9.61-0.48,19.14-1.43,28.57l32.96-18.8v-77.12C3894.25,2405.59,3876.52,2407.89,3855.33,2408.46z" />
+              <path d="M3298.94,2472.95c0-67.83,23.81-132,67.46-182.99c-195.15-110.82-467.32-277.13-728.46-277.13c-63.63,0-156.91,0-156.91,0l0.72,117.14c0,0,60.5,13.34,17.71,44.11c-18.48,13.29-62.47,12.65-116.42,12.65c-57.96,0-93.16,30.74-111.47,30.74c-10.44,0-71.36,0.94-129.3,1.75c10.43-4.12,10.47-11.83,10.47-20.7c0-13.19,0-23.87-34.3-23.87c-34.3,0-62.11,10.68-62.11,23.87c0,9.38,14.12,17.48,34.61,21.38c-22.65,0.28-41.48,0.46-51.73,0.46c-40.48,0-71.22,31.82-89.66,31.82c-18.44,0-226.32-1.93-279.59-1.93c-42.55,0-137.08-22.44-246.62-31.72c28.45,13.63,54.69,32.13,77.65,55.1c52.72,52.72,81.97,122.64,82.54,197.11c36.33,3.85,57.51,6.08,57.51,6.08l7.71,173.05h1712.58C3320.92,2599.9,3298.94,2538.12,3298.94,2472.95z" />
+              <path d="M3580.83,2235.78c-130.98,0-237.17,106.19-237.17,237.17c0,130.98,106.19,237.17,237.17,237.17c130.99,0,237.17-106.18,237.17-237.17C3818,2341.97,3711.82,2235.78,3580.83,2235.78z M3580.83,2595.78c-67.83,0-122.82-55-122.82-122.83c0-67.83,54.99-122.83,122.82-122.83c67.83,0,122.83,54.99,122.83,122.83C3703.66,2540.78,3648.66,2595.78,3580.83,2595.78z" />
+            </clipPath>
+          </defs>
+        </svg>
+        <canvas class="system-dot-canvas" aria-hidden="true"></canvas>
+        <div class="copy copy--module">
+          <p class="eyebrow">VISÃO DE SISTEMA</p>
+          <h2>As frentes começam a ganhar forma.</h2>
+          <p>A proposta se desdobra em frentes práticas, conectando operação, tecnologia e governança em uma estrutura de atuação.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
